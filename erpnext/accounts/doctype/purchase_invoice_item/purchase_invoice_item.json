@@ -486,7 +486,8 @@
    "options": "Account",
    "print_hide": 1,
    "print_width": "120px",
-   "width": "120px"
+   "width": "120px",
+   "reqd": 1
   },
   {
    "fieldname": "item_tax_template",
